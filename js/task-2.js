@@ -10,10 +10,9 @@ class Storage {
     this.#items.push(newItem);
   }
   removeItem(itemToRemove) {
-    for (const string of this.#items) {
-      if (string === itemToRemove) {
-        this.#items.splice(string, 1);
-      }
+    const index = this.#items.indexOf(itemToRemove);
+    if (index !== -1) {
+      this.#items.splice(index, 1);
     }
   }
 }
